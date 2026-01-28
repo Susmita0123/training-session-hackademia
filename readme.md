@@ -1,4 +1,9 @@
-Welcome to training-session! 2026
+# GitHub Practice
 
-Day1: Git and github
+Name Susmita Bhattarai
 
+-Topics Practiced:
+-Git clone
+-Branch creation
+-Commit and push
+-Pull Request
